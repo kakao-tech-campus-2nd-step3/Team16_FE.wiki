@@ -5,7 +5,7 @@
 
 - [환경 설정](https://github.com/kakao-tech-campus-2nd-step3/Team16_FE/wiki/%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
 - [Issue](https://github.com/kakao-tech-campus-2nd-step3/Team16_FE/wiki/Issue)
-- [Pull-request]()
+- [Pull-request](https://github.com/kakao-tech-campus-2nd-step3/Team16_FE/wiki/Pull-request)
 - [commit]()
 
 
