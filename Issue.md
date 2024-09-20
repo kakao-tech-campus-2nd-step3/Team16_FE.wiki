@@ -8,15 +8,20 @@
 
 - new issue를 클릭합니다.
 
-![image.png](%E1%84%92%E1%85%A7%E1%86%B8%E1%84%8B%E1%85%A5%E1%86%B8%20%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B3%20731a583e07a34bd985ce6c19100bc35e/image.png)
+![image](https://github.com/user-attachments/assets/4a5454c8-f442-4556-8875-88a340fdef4a)
+
 
 - get start를 누르면 기존에 만들어둔 템플릿으로 작성이 가능합니다.
 
-![image.png](%E1%84%92%E1%85%A7%E1%86%B8%E1%84%8B%E1%85%A5%E1%86%B8%20%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B3%20731a583e07a34bd985ce6c19100bc35e/image%201.png)
+![image 1](https://github.com/user-attachments/assets/282feb21-b690-4e64-bf11-0d0e6402ee9a)
+
+
 
 - 할일에 대한 title과 content를 작성한 후 Assignee와 Label을 설정합니다. 이후 submit하여 이슈를 생성합니다.
 
-![image.png](%E1%84%92%E1%85%A7%E1%86%B8%E1%84%8B%E1%85%A5%E1%86%B8%20%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B3%20731a583e07a34bd985ce6c19100bc35e/image%202.png)
+![image 2](https://github.com/user-attachments/assets/28133fc2-71db-4049-b79a-c66c49279399)
+
+
 
 ### 작업하기
 
@@ -30,9 +35,9 @@ ex) `chore/1-environment-setting`
 
 구체적인 절차는 아래와 같습니다. 
 
-1. git switch Weekly : Weekly브랜치로 이동
-2. git pull origin Weekly : Weekly 브랜치를 remote와 동일하게 변경
-3. git switch -C 브랜치명 : Weekly브랜치에서 새로운 브랜치 분기(생성)
+1. `git switch Weekly` : Weekly브랜치로 이동
+2. `git pull origin Weekly` : Weekly 브랜치를 remote와 동일하게 변경
+3. `git switch -C 브랜치명` : Weekly브랜치에서 새로운 브랜치 분기(생성)
 4. 작업 하기
-5. git push origin 브랜치명 : 작업한 내용을 remote에 올림
+5. `git push origin 브랜치명` : 작업한 내용을 remote에 올림
 
