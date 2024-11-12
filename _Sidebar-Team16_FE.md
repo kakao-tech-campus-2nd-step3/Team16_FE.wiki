@@ -7,6 +7,6 @@
 - [Issue](https://github.com/kakao-tech-campus-2nd-step3/Team16_FE/wiki/Issue)
 - [Pull-request](https://github.com/kakao-tech-campus-2nd-step3/Team16_FE/wiki/Pull-request)
 - [commit](https://github.com/kakao-tech-campus-2nd-step3/Team16_FE/wiki/Commit)
-
+- [branch 전략](https://github.com/kakao-tech-campus-2nd-step3/Team16_FE/wiki/Branch-%EC%A0%84%EB%9E%B5)
 
 </details>
